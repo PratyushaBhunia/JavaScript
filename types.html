@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Types of adding JS</title>
+</head>
+<body>
+    <h1>Types of adding JS</h1>
+    <button onclick="message1()">Click Me1</button>
+    <!-- Internal js -->
+ <script>
+    function message1(){
+    document.writeln("<h1>Welcome to Internal JS</h1>")
+    console.log("Thank you1")
+    }
+</script>
+    <!-- External js -->
+    <button onclick="message2()">Click Me2</button>
+    <script src="script.js"></script>
+</body>
+</html>

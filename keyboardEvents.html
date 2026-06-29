@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keyboard Events</title>
+</head>
+<body>
+    <h2>Keyboard Events</h2>
+    <br>
+    <div id="myDiv"></div>
+    <br>
+    <input type="text" id="myInput">
+
+    <script>
+        let i=document.querySelector("input")
+        i.addEventListener("keydown", (event) => {
+            console.log("The key pressed", event.key);
+        })
+        
+        i.addEventListener("keyup", (event) => {
+            console.log("The key relased", event.key);
+        })
+
+        i.addEventListener("keypress", (e) => {
+            const pattern = /^[a-zA-Z]$/;
+            if(! pattern.test(e.key)) {
+                e.preventDefault();
+            }
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SetAttribute, GetAttribute & RemoveAttribute</title>
+</head>
+<body>
+    <a href="https://www.kodnest.com">Click to visit kodnest</a>
+    <br>
+    <button onclick="set()">Set Attribute</button>
+    <button onclick="get()">Get Attribute</button>
+    <button onclick="remove()">Remove Attribute</button>
+    <script>
+        let link=document.querySelector("a");
+        
+        function set() {
+            link.setAttribute("href", "https://www.instagram.com");
+            link.innerText="Click to visit instagram";
+        }
+
+        function get() {
+            let url=link.getAttribute("href");
+            alert("The url is "+url);
+        }
+
+        function remove() {
+            let url=link.removeAttribute("href");
+            alert("The href attribute is removed");
+        }
+    </script>
+</body>
+</html>

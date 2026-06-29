@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Events</title>
+</head>
+<body>
+    <form>
+        <label>Enter name:</label>
+        <input type="text" id="name">
+        <br>
+        <br>
+        <button type="submit">Submit</button>
+    </form>
+    <script>
+        let i=document.querySelector("form");
+        i.addEventListener("submit", (e) => {
+            e.preventDefault();
+            alert("Form submitted successfully");
+        })
+
+        let j=document.querySelector("#name");
+        j.addEventListener("focus", () => {
+            console.log("Input field focused");
+        })
+
+        j.addEventListener("blur", () => {
+            console.log("Infut field is not focused");
+        })
+
+        j.addEventListener("change", (e) => {
+            console.log(`Input changed to: ${e.target.value}`)
+        })
+
+        j.addEventListener("input", (e) => {
+            console.log(`The input is ${e.target.value}`)
+        })
+    </script>
+</body>
+</html>
